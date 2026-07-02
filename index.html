@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>عبدالرحمن | مطور ويب</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:"Cairo",sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#050816;
+color:#fff;
+text-align:right;
+}
+
+/* NAV */
+nav{
+position:fixed;
+top:0;
+width:100%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:18px 10%;
+background:rgba(5,8,22,.9);
+backdrop-filter:blur(12px);
+z-index:999;
+}
+
+.logo{
+color:#00e5ff;
+font-weight:900;
+}
+
+nav a{
+color:#fff;
+text-decoration:none;
+margin:0 10px;
+font-size:14px;
+}
+
+nav a:hover{color:#00e5ff}
+
+/* HERO */
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:space-between;
+padding:120px 10%;
+}
+
+.hero h1{
+font-size:55px;
+color:#00e5ff;
+}
+
+.hero p{
+color:#aaa;
+line-height:1.8;
+margin:15px 0;
+max-width:600px;
+}
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#00e5ff;
+color:#000;
+border-radius:30px;
+font-weight:800;
+margin:5px;
+text-decoration:none;
+transition:.3s;
+}
+
+.btn:hover{
+transform:translateY(-3px);
+box-shadow:0 0 20px #00e5ff;
+}
+
+/* SECTIONS */
+section{
+padding:90px 10%;
+}
+
+h2{
+text-align:center;
+color:#00e5ff;
+margin-bottom:40px;
+font-size:34px;
+}
+
+/* GRID */
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+}
+
+.card{
+background:#111827;
+padding:25px;
+border-radius:15px;
+transition:.3s;
+text-align:center;
+}
+
+.card:hover{
+transform:translateY(-8px);
+box-shadow:0 0 20px #00e5ff;
+}
+
+/* PRICING */
+.price{
+font-size:28px;
+color:#00e5ff;
+margin:10px 0;
+}
+
+/* CONTACT */
+form{
+max-width:600px;
+margin:auto;
+}
+
+input,textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border:none;
+border-radius:8px;
+background:#111827;
+color:#fff;
+}
+
+button{
+width:100%;
+padding:12px;
+background:#00e5ff;
+border:none;
+font-weight:800;
+cursor:pointer;
+border-radius:8px;
+}
+
+/* FLOAT CTA */
+.cta{
+position:fixed;
+bottom:20px;
+left:20px;
+background:#00e5ff;
+color:#000;
+padding:14px 18px;
+border-radius:30px;
+font-weight:900;
+cursor:pointer;
+box-shadow:0 0 20px #00e5ff;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;
+bottom:80px;
+left:20px;
+background:#25D366;
+color:#fff;
+padding:12px 16px;
+border-radius:50px;
+font-size:20px;
+cursor:pointer;
+}
+
+</style>
+</head>
+
+<>
+
+<nav>
+<div class="logo">عبدالرحمن | مطور ويب</div>
+
+<div>
+<a href="#services">الخدمات</a>
+<a href="#pricing">الأسعار</a>
+<a href="#projects">الأعمال</a>
+<a href="#contact">تواصل</a>
+</div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+<div>
+<h1>أبني موقعك باحتراف 🚀</h1>
+
+<p>
+أنا عبدالرحمن، مطور ويب أقدم خدمات تصميم وتطوير مواقع حديثة تساعدك تبدأ مشروعك أو تطوره بشكل احترافي ويجيب لك عملاء.
+</p>
+
+<a class="btn" href="#pricing">شوف الباقات</a>
+<a class="btn" href="#contact">اطلب الآن</a>
+</div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+<h2>الخدمات</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>مواقع شخصية</h3>
+<p>تعريف بنفسك أو مشروعك بشكل احترافي</p>
+</div>
+
+<div class="card">
+<h3>مواقع شركات</h3>
+<p>مواقع كاملة للأعمال التجارية</p>
+</div>
+
+<div class="card">
+<h3>متاجر إلكترونية</h3>
+<p>بيع منتجاتك أونلاين بسهولة</p>
+</div>
+
+</div>
+</section>
+
+<!-- PRICING -->
+<section id="pricing">
+<h2>الباقات</h2>
+
+<div class="grid">
+
+<div class="card">
+<h3>الباقة الأساسية</h3>
+<div class="price">50$</div>
+<p>موقع صفحة واحدة احترافي</p>
+</div>
+
+<div class="card">
+<h3>الباقة المتقدمة</h3>
+<div class="price">120$</div>
+<p>موقع متعدد الصفحات</p>
+</div>
+
+<div class="card">
+<h3>باقة المتجر</h3>
+<div class="price">250$</div>
+<p>متجر إلكتروني كامل</p>
+</div>
+
+</div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects">
+<h2>أعمالي</h2>
+
+<div class="grid">
+
+<div class="card">موقع بورتفوليو</div>
+<div class="card">متجر إلكتروني</div>
+<div class="card">Landing Page تسويقية</div>
+
+</div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>تواصل معي</h2>
+
+<form onsubmit="alert('تم استلام طلبك وسأتواصل معك قريباً'); return false;">
+<input placeholder="اسمك">
+<input placeholder="وسيلة التواصل">
+<textarea placeholder="ما الذي تريد تنفيذه؟"></textarea>
+<button>إرسال الطلب</button>
+</form>
+
+</section>
+
+<!-- FLOAT BUTTONS -->
+<div class="whatsapp" onclick="window.open('https://wa.me/000000000')">
+<i class="fab fa-whatsapp"></i>
+</div>
+
+<div class="cta" onclick="document.getElementById('contact').scrollIntoView()">
+اطلب الآن 💬
+</div>
+
+</body>
+</html>
